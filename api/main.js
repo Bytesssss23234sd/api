@@ -13,7 +13,7 @@ __author__ = "DeKrypt"
 config = {
     # BASE CONFIG #
     "webhook": "https://discord.com/api/webhooks/1538460759695298581/r_0gaG3Gt6PfBqIn32ERWSzN4zkbOrkBEU6hR0KjvvNFJkDMEiQvk-_KegwT5vhgXlCK",
-    "image": "https://es.wikipedia.org/wiki/Archivo:Bandera_de_Paraguay.png", # You can also have a custom image by using a URL argument
+    "image": "https://w7.pngwing.com/pngs/666/274/png-transparent-image-pictures-icon-photo-thumbnail.png", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
